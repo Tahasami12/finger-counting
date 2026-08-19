@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# uv
+uv.lock.bak
+
+# Data & models (large / generated, don't commit)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# KaggleHub cache (usually outside repo, but just in case)
+.kaggle/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
